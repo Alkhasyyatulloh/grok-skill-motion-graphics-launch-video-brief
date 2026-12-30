@@ -1,5 +1,10 @@
 # Motion Graphics Launch Video Brief Skill for Grok
 
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
 A motion graphics launch video brief skill for Grok that briefs a motion-graphics launch video: shots, easing, typography, and sound cues.
 
 This motion graphics launch video brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable motion graphics launch video brief workflow instead of improvising each time.
